@@ -23,7 +23,7 @@
     },
     "nightly_background": "#a6420c",
     "transform": "Solve each pixel's background contribution a in p = a*F + (1-a)*background for the ink and paper foregrounds, then recolour only the background region reached by a flush inward from the icon's transparent padding, so the accent bars that share the background colour keep their brightness behind the ink outlines. Preserve alpha, padding, foreground and detail RGBA. Derive native-size frames separately by area-averaging from the 1024 master (not upscaled from 256) and pack them into ICO/ICNS. No crescent, letter or badge.",
-    "generator": "pure-Python stdlib script (zlib/struct), run once by the porting agent; not committed, matching PhotoCraft's provenance-only record",
+    "generator": "pure-Python stdlib script (zlib/struct), run once by the porting agent; not committed, matching Lyfe Photo's provenance-only record",
     "generator_sha256": "0f90e2d49fe8fc3f2c75c442e730f49652e9b47b0bf9b8ee83c0a9214088569e"
   },
   "outputs": {
